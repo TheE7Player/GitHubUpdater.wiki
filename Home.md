@@ -1,3 +1,4 @@
+
 # Welcome to the GitHubUpdater wiki!
 Welcome to the GitHubUpdater Project! Helping _you_ to implement an easy updater for your applications or to use its API to get updates automatically for your favourite projects!
 
@@ -19,6 +20,9 @@ _Example_: C# Library uses Properties, as Java uses Getter and Setter methods
 If your desired project language isn't supported, please contribute! There is a page on how the library structure should be implemented, you can solve other peoples hassle! All help is granted!
 
 _Note_: Please inform me in advanced! Don't want more than one person working on the same language!
+
+The guidelines are here: [Developing the Library](https://github.com/TheE7Player/GitHubUpdater/wiki/developing-the-library)
+
 ***
 ## Library versions
 The library itself does not update itself, this will make the project smaller and will cause less issues.
